@@ -1,20 +1,14 @@
-<h1 align="center">Primeiro Projeto em Java</h1>
+<h1 align="center">Estudos de Front-End</h1>
 
-Projeto desenvolvido na curso **Java: criando a sua primeira aplicação** da _Alura_. O objetivo foi criar um projeto na linguagem Java, com uso da IDE IntelliJ, abordando temas fundamentais da linguagem como principais tipos de dados, controle do fluxo da aplicação e utilização do Scanner para entrada de dados.
+Repositório destinado a armazenar códigos desenvolvidos durante estudos na área de front-end.
 
-## ✨ Sobre o Projeto ##
+## 🛠️ HTML ##
 
-<img align="center" src="./imagens/print.gif" alt="Sessão Principal do Alura Plus">
+Linguagem de **marcação** utilizada para estruturar páginas web. É o esqueleto de qualquer aplicação web.
 
-</br>
+## 🛠️ CSS ##
 
-O projeto é um portfólio com duas páginas, criado com o objetivo de reforçar conhecimentos em estruturação HTML e estilização com CSS moderno. 
-O layout foi inspirado no modelo do Figma que pode ser visualizado através do link:
-🔗 [Figma do Portólio da Joana Santos](https://www.figma.com/community/file/1410367096860989575)
-
-## 🛠️ Versão utilizada ##
-
-* java 25.0.1 2025-10-21 LTS
+**Folha de estilo** utilizada para estilizar páginas web.
 
 ## 🖥️ Como visualizar ##
 
