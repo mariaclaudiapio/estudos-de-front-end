@@ -5,6 +5,7 @@ Repositório destinado a armazenar códigos desenvolvidos durante estudos na ár
 ## 🛠️ HTML ##
 
 Linguagem de **marcação** utilizada para estruturar páginas web. É o esqueleto de qualquer aplicação web.
+* \<!DOCTYPE html>\: determina qual é a versão do HTML;
 
 ## 🛠️ CSS ##
 
